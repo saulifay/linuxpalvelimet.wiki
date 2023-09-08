@@ -1,1 +1,1 @@
-Welcome to the linuxpalvelimet wiki!
+Linux-palvelimet kurssin tehtävät ja materiaalit.
